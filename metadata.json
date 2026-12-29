@@ -1,0 +1,6 @@
+{
+  "name": "Atomiao AI 指揮中心",
+  "description": "結合三瀏覽器多帳號分流、雙軌算力額度追蹤、中央資料交接與提示詞庫的 2.5D 互動模擬指揮中心（PWA）。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
